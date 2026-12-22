@@ -256,3 +256,19 @@ For more information about the**ToX Premium Utility**, visit #💫・premium-uti
 **Updated:** December 15, 2026
 
 #**TOX PREMIUM `V4.2.9` Change Log**## >**Tweaks Related Changes:*** Improved**General Latency Tweaks*** Improved**General Performance Tweaks*** Improved**One-Click Optimizer*** Improved**Audio Optimization**## >**Bug Fixes:*** Fixed**Minor Bugs**For more information about the**ToX Premium Utility**, visit #💫・premium-utility
+
+---
+
+**Updated:** December 22, 2026
+
+#**TOX PREMIUM `V4.3.0` Change Log**## >**App Related Changes:*** Minor**UI Improvements*** Fixed various**Visual Bugs**## >**Tweaks Related Changes:*** Improved**General Latency Tweaks*** Improved**Controller Optimization*** Added**Disable Startup Apps**to General Performance Tweaks' Expert Mode
+* Added**Expert Mode**to Kernel Optimization
+
+## >**New Features:*** Added**Automatic System Restore Points**before One-Click Optimizer or the first optimization
+* Added**Registry Backups**inside the Backup tab
+* Added**Optimization History**inside the Settings tab, logging every feature and tweak you use
+* Added**Hardware Compatibility Checks**to prevent incompatible optimizations from being applied
+
+## >**Bug Fixes:*** Fixed various**Revert Issues**causing some tweaks to not revert properly
+
+For more information about the**ToX Premium Utility**, visit #💫・premium-utility
